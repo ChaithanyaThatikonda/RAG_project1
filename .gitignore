@@ -1,7 +1,7 @@
+@"
 .env
 .venv/
-venv/
 __pycache__/
-qdrant.db/
-qdrant_db/
-.ipynb_checkpoints/
+*.pyc
+qdrant.db/.lock
+"@ | Out-File -FilePath .gitignore -Encoding utf8
